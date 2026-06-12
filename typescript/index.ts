@@ -1,7 +1,8 @@
 let iconNavBar :HTMLElement | null = document.getElementById("iconNavBar");
-iconNavBar?.addEventListener("mouseover", showNavBar);
+iconNavBar?.addEventListener("mouseenter", showNavBar);
 let navBar :HTMLElement | null = document.getElementById("navBar");
-navBar?.addEventListener("mouseout", hideNavBar);
+let divMainPage :HTMLElement | null = document.getElementById("mainPage");
+divMainPage?.addEventListener("mouseenter", hideNavBar);
 
 function showNavBar(){
  navBar?.classList.replace("navBarDontShow", "navBarShow")

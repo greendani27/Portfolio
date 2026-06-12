@@ -1,14 +1,24 @@
-#container{
+body {
+    margin: 0;
+}
+
+#container {
+    min-height: 100vh;
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+#mainPage {
+    display: grid;
+    grid-template-rows: auto 1fr;  /* título | contenido */
+    flex: 1;                        /* ocupa todo el espacio disponible */
 }
 
 #divTitle {
     width: 100%;
     height: auto;
-    display: inherit;
-    justify-content: inherit;
+    display: flex;
+    justify-content: center;
 }
 
 #divDescription {
@@ -16,7 +26,7 @@
     margin-right: 10%;
 }
 
-#iconNavBar{
+#iconNavBar {
     height: 7%;
     width: auto;
     position: absolute;
@@ -24,30 +34,38 @@
     left: 4%;
 }
 
-.navBarDontShow{
+#navBar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.navBarDontShow {
     position: absolute;
     top: 0;
-    left: -25%;
+    left: -30%;
     background-color: #808080;
     height: 100%;
-    width: auto;
+    width: 30%;
     transition: left 1s;
 }
 
-.navBarShow{
+.navBarShow {
     position: absolute;
     top: 0;
     left: 0%;
     background-color: #808080;
     height: 100%;
-    width: auto;
+    width: 30%;
     transition: left 1s;
+}
+
+.navBarOption {
+    /*padding-left: 20%;*/
+    text-align: center;
 }
 
 #footer {
-    position: absolute;
-    top: 90%;
-    left: 0%;
     background-color: #808080;
     width: 100%;
     height: auto;
