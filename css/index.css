@@ -1,0 +1,56 @@
+#container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#divTitle {
+    width: 100%;
+    height: auto;
+    display: inherit;
+    justify-content: inherit;
+}
+
+#divDescription {
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#iconNavBar{
+    height: 7%;
+    width: auto;
+    position: absolute;
+    top: 4%;
+    left: 4%;
+}
+
+.navBarDontShow{
+    position: absolute;
+    top: 0;
+    left: -25%;
+    background-color: #808080;
+    height: 100%;
+    width: auto;
+    transition: left 1s;
+}
+
+.navBarShow{
+    position: absolute;
+    top: 0;
+    left: 0%;
+    background-color: #808080;
+    height: 100%;
+    width: auto;
+    transition: left 1s;
+}
+
+#footer {
+    position: absolute;
+    top: 90%;
+    left: 0%;
+    background-color: #808080;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+}
